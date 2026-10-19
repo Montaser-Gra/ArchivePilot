@@ -1,0 +1,26 @@
+# Local build products and caches
+.build/
+.build-local/
+.swiftpm/
+DerivedData/
+
+# macOS metadata and local IDE settings
+.DS_Store
+._*
+xcuserdata/
+*.xcuserstate
+
+# Distribute app bundles and archives separately from source
+*.app/
+*.dSYM/
+*.zip
+*.dmg
+*.pkg
+
+# Local credentials (none required by this app)
+.env
+.env.*
+!.env.example
+*.p12
+*.p8
+*.key
